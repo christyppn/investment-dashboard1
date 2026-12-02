@@ -1,60 +1,60 @@
 {
-    "timestamp": "2026-12-01 14:04:16",
+    "timestamp": "2026-12-02 19:56:45",
     "fund_name": "伯克希爾·哈撒韋 (BRK.B) 13F 持倉 (Q3 2026)",
-    "total_value": 423.76,
-    "cash_ratio": 159.21,
-    "top_10_ratio": 88.64,
-    "quarterly_change": -4.73,
+    "total_value": 390.25,
+    "cash_ratio": 163.68,
+    "top_10_ratio": 88.88,
+    "quarterly_change": -1.1,
     "holdings": [
         {
             "symbol": "AAPL",
-            "value": 155.26,
-            "change": -0.84
+            "value": 152.12,
+            "change": -0.19
         },
         {
             "symbol": "BAC",
-            "value": 57.15,
-            "change": 4.4
+            "value": 54.51,
+            "change": -1.39
         },
         {
             "symbol": "KO",
-            "value": 26.18,
-            "change": -0.75
+            "value": 25.36,
+            "change": 1.99
         },
         {
             "symbol": "AMZN",
-            "value": 15.45,
-            "change": 2.18
+            "value": 18.59,
+            "change": -2.03
         },
         {
             "symbol": "AXP",
-            "value": 10.28,
-            "change": -3.07
+            "value": 10.72,
+            "change": 0.23
         },
         {
             "symbol": "CVX",
-            "value": 8.74,
-            "change": -1.16
+            "value": 7.96,
+            "change": 1.67
         },
         {
             "symbol": "OXY",
-            "value": 3.01,
-            "change": -7.29
+            "value": 3.67,
+            "change": 5.3
         },
         {
             "symbol": "MCO",
-            "value": 4.9,
-            "change": 1.39
+            "value": 2.04,
+            "change": 2.09
         },
         {
             "symbol": "VRSN",
-            "value": 2.54,
-            "change": 0.88
+            "value": 2.89,
+            "change": 0.52
         },
         {
             "symbol": "HPQ",
-            "value": 1.95,
-            "change": 0.43
+            "value": 1.7,
+            "change": 0.63
         }
     ]
 }
