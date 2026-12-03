@@ -7755,3 +7755,22 @@
 2026-12-02 19:56:45,018 - INFO - Successfully saved data to data/market_breadth.json
 2026-12-02 19:56:45,018 - INFO - Successfully generated dummy data.
 2026-12-02 19:56:45,018 - INFO - Data synchronization complete.
+2026-12-03 23:34:54,578 - INFO - Starting data synchronization script...
+2026-12-03 23:34:54,643 - INFO - Successfully saved data to data/fear_greed_index.json
+2026-12-03 23:34:54,643 - INFO - Successfully fetched Fear & Greed Index from Alternative.me API.
+2026-12-03 23:34:55,762 - INFO - Successfully saved data to data/hibor_rates.json
+2026-12-03 23:34:55,762 - INFO - Successfully fetched HIBOR rates.
+2026-12-03 23:34:57,151 - INFO - Successfully saved data to data/market_data_history.json
+2026-12-03 23:34:57,151 - INFO - Successfully saved data to data/money_fund_data.json
+2026-12-03 23:34:57,152 - INFO - Successfully fetched market data from Yahoo Finance.
+2026-12-03 23:34:57,361 - INFO - Successfully fetched financial ratios for SPY.
+2026-12-03 23:34:57,525 - INFO - Successfully fetched financial ratios for QQQ.
+2026-12-03 23:34:57,525 - INFO - Successfully saved data to data/financial_ratios.json
+2026-12-03 23:34:57,560 - INFO - Successfully saved data to data/market_breadth.json
+2026-12-03 23:34:57,561 - INFO - Successfully saved data to data/13f-data.json
+2026-12-03 23:34:57,561 - INFO - Successfully saved data to data/market_sentiment.json
+2026-12-03 23:34:57,562 - INFO - Successfully saved data to data/fund_flows.json
+2026-12-03 23:34:57,562 - INFO - Successfully saved data to data/market_sentiment_history.json
+2026-12-03 23:34:57,562 - INFO - Successfully saved data to data/market_breadth.json
+2026-12-03 23:34:57,562 - INFO - Successfully generated dummy data.
+2026-12-03 23:34:57,562 - INFO - Data synchronization complete.

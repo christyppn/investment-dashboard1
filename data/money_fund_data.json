@@ -1,29 +1,29 @@
 {
-    "timestamp": "2026-12-02 19:56:44",
+    "timestamp": "2026-12-03 23:34:57",
     "funds": [
         {
             "symbol": "VOO",
-            "latest_price": 680.6347045898438,
-            "daily_change_percent": 0.19205503469272855,
-            "date": "2026-12-02"
+            "latest_price": 679.47998046875,
+            "daily_change_percent": 0.04564358943919267,
+            "date": "2026-12-03"
         },
         {
             "symbol": "VTI",
-            "latest_price": 365.2699890136719,
-            "daily_change_percent": 0.23324064393244193,
-            "date": "2026-12-02"
+            "latest_price": 364.8699951171875,
+            "daily_change_percent": 0.09875870124773645,
+            "date": "2026-12-03"
         },
         {
             "symbol": "BND",
-            "latest_price": 70.625,
-            "daily_change_percent": -0.06367365234358768,
-            "date": "2026-12-02"
+            "latest_price": 70.63999938964844,
+            "daily_change_percent": 0.0,
+            "date": "2026-12-03"
         },
         {
             "symbol": "BIL",
-            "latest_price": 91.39990234375,
-            "daily_change_percent": 0.01083592752784135,
-            "date": "2026-12-02"
+            "latest_price": 91.41000366210938,
+            "daily_change_percent": 0.021888907533140767,
+            "date": "2026-12-03"
         }
     ]
 }

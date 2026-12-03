@@ -1,60 +1,60 @@
 {
-    "timestamp": "2026-12-02 19:56:45",
+    "timestamp": "2026-12-03 23:34:57",
     "fund_name": "伯克希爾·哈撒韋 (BRK.B) 13F 持倉 (Q3 2026)",
-    "total_value": 390.25,
-    "cash_ratio": 163.68,
-    "top_10_ratio": 88.88,
-    "quarterly_change": -1.1,
+    "total_value": 440.69,
+    "cash_ratio": 177.55,
+    "top_10_ratio": 80.33,
+    "quarterly_change": -0.68,
     "holdings": [
         {
             "symbol": "AAPL",
-            "value": 152.12,
-            "change": -0.19
+            "value": 152.21,
+            "change": 2.06
         },
         {
             "symbol": "BAC",
-            "value": 54.51,
-            "change": -1.39
+            "value": 55.2,
+            "change": -6.2
         },
         {
             "symbol": "KO",
-            "value": 25.36,
-            "change": 1.99
+            "value": 27.87,
+            "change": 0.27
         },
         {
             "symbol": "AMZN",
-            "value": 18.59,
-            "change": -2.03
+            "value": 16.89,
+            "change": -4.9
         },
         {
             "symbol": "AXP",
-            "value": 10.72,
-            "change": 0.23
+            "value": 9.24,
+            "change": -3.65
         },
         {
             "symbol": "CVX",
-            "value": 7.96,
-            "change": 1.67
+            "value": 7.32,
+            "change": -4.72
         },
         {
             "symbol": "OXY",
-            "value": 3.67,
-            "change": 5.3
+            "value": 6.97,
+            "change": 5.28
         },
         {
             "symbol": "MCO",
-            "value": 2.04,
-            "change": 2.09
+            "value": 4.57,
+            "change": 1.62
         },
         {
             "symbol": "VRSN",
-            "value": 2.89,
-            "change": 0.52
+            "value": 2.08,
+            "change": 0.88
         },
         {
             "symbol": "HPQ",
-            "value": 1.7,
-            "change": 0.63
+            "value": 1.72,
+            "change": 0.03
         }
     ]
 }
