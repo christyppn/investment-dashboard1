@@ -7793,3 +7793,25 @@
 2026-12-04 12:49:43,174 - INFO - Successfully saved data to data/market_breadth.json
 2026-12-04 12:49:43,174 - INFO - Successfully generated dummy data.
 2026-12-04 12:49:43,174 - INFO - Data synchronization complete.
+2026-12-05 05:53:04,254 - INFO - Starting data synchronization script...
+2026-12-05 05:53:04,390 - INFO - Successfully saved data to data/fear_greed_index.json
+2026-12-05 05:53:04,390 - INFO - Successfully fetched Fear & Greed Index from Alternative.me API.
+2026-12-05 05:53:05,554 - INFO - Successfully saved data to data/hibor_rates.json
+2026-12-05 05:53:05,554 - INFO - Successfully fetched HIBOR rates.
+2026-12-05 05:53:07,124 - ERROR - 
+1 Failed download:
+2026-12-05 05:53:07,124 - ERROR - ['BND']: OperationalError('database is locked')
+2026-12-05 05:53:07,179 - INFO - Successfully saved data to data/market_data_history.json
+2026-12-05 05:53:07,179 - INFO - Successfully saved data to data/money_fund_data.json
+2026-12-05 05:53:07,179 - INFO - Successfully fetched market data from Yahoo Finance.
+2026-12-05 05:53:07,399 - INFO - Successfully fetched financial ratios for SPY.
+2026-12-05 05:53:07,548 - INFO - Successfully fetched financial ratios for QQQ.
+2026-12-05 05:53:07,549 - INFO - Successfully saved data to data/financial_ratios.json
+2026-12-05 05:53:07,607 - INFO - Successfully saved data to data/market_breadth.json
+2026-12-05 05:53:07,609 - INFO - Successfully saved data to data/13f-data.json
+2026-12-05 05:53:07,609 - INFO - Successfully saved data to data/market_sentiment.json
+2026-12-05 05:53:07,609 - INFO - Successfully saved data to data/fund_flows.json
+2026-12-05 05:53:07,610 - INFO - Successfully saved data to data/market_sentiment_history.json
+2026-12-05 05:53:07,610 - INFO - Successfully saved data to data/market_breadth.json
+2026-12-05 05:53:07,610 - INFO - Successfully generated dummy data.
+2026-12-05 05:53:07,610 - INFO - Data synchronization complete.
