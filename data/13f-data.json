@@ -1,60 +1,60 @@
 {
-    "timestamp": "2026-12-05 05:53:07",
+    "timestamp": "2026-12-06 05:40:03",
     "fund_name": "伯克希爾·哈撒韋 (BRK.B) 13F 持倉 (Q3 2026)",
-    "total_value": 412.38,
-    "cash_ratio": 174.7,
-    "top_10_ratio": 83.97,
-    "quarterly_change": -1.96,
+    "total_value": 392.57,
+    "cash_ratio": 159.93,
+    "top_10_ratio": 84.77,
+    "quarterly_change": 4.64,
     "holdings": [
         {
             "symbol": "AAPL",
-            "value": 159.2,
-            "change": 1.83
+            "value": 141.28,
+            "change": 2.38
         },
         {
             "symbol": "BAC",
-            "value": 55.61,
-            "change": -1.37
+            "value": 56.62,
+            "change": -1.21
         },
         {
             "symbol": "KO",
-            "value": 25.61,
-            "change": -0.24
+            "value": 27.56,
+            "change": 0.48
         },
         {
             "symbol": "AMZN",
-            "value": 10.97,
-            "change": 1.67
+            "value": 10.65,
+            "change": -1.8
         },
         {
             "symbol": "AXP",
-            "value": 11.88,
-            "change": -3.08
+            "value": 11.43,
+            "change": 2.85
         },
         {
             "symbol": "CVX",
             "value": 7.37,
-            "change": 4.97
+            "change": -3.04
         },
         {
             "symbol": "OXY",
-            "value": 4.75,
-            "change": -2.92
+            "value": 3.26,
+            "change": -5.72
         },
         {
             "symbol": "MCO",
-            "value": 4.43,
-            "change": 0.52
+            "value": 4.51,
+            "change": -2.48
         },
         {
             "symbol": "VRSN",
-            "value": 2.33,
-            "change": -0.08
+            "value": 1.15,
+            "change": -1.47
         },
         {
             "symbol": "HPQ",
-            "value": 1.06,
-            "change": 0.16
+            "value": 1.83,
+            "change": 0.17
         }
     ]
 }
