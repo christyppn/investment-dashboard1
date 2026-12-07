@@ -7836,3 +7836,24 @@
 2026-12-06 05:40:03,463 - INFO - Successfully saved data to data/market_breadth.json
 2026-12-06 05:40:03,463 - INFO - Successfully generated dummy data.
 2026-12-06 05:40:03,463 - INFO - Data synchronization complete.
+2026-12-07 06:00:21,684 - INFO - Starting data synchronization script...
+2026-12-07 06:00:21,903 - INFO - Successfully saved data to data/fear_greed_index.json
+2026-12-07 06:00:21,903 - INFO - Successfully fetched Fear & Greed Index from Alternative.me API.
+2026-12-07 06:00:23,312 - WARNING - HIBOR data is old. Date: 2026-11-30. Max freshness: 5 days.
+2026-12-07 06:00:23,312 - INFO - Successfully saved data to data/hibor_rates.json
+2026-12-07 06:00:23,313 - INFO - Successfully fetched HIBOR rates.
+2026-12-07 06:00:23,316 - INFO - Failed to create TzCache, reason: Error creating TzCache folder: '/home/runner/.cache/py-yfinance' reason: [Errno 17] File exists: '/home/runner/.cache/py-yfinance'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+2026-12-07 06:00:25,859 - INFO - Successfully saved data to data/market_data_history.json
+2026-12-07 06:00:25,859 - INFO - Successfully saved data to data/money_fund_data.json
+2026-12-07 06:00:25,860 - INFO - Successfully fetched market data from Yahoo Finance.
+2026-12-07 06:00:26,306 - INFO - Successfully fetched financial ratios for SPY.
+2026-12-07 06:00:26,606 - INFO - Successfully fetched financial ratios for QQQ.
+2026-12-07 06:00:26,607 - INFO - Successfully saved data to data/financial_ratios.json
+2026-12-07 06:00:26,765 - INFO - Successfully saved data to data/market_breadth.json
+2026-12-07 06:00:26,767 - INFO - Successfully saved data to data/13f-data.json
+2026-12-07 06:00:26,767 - INFO - Successfully saved data to data/market_sentiment.json
+2026-12-07 06:00:26,767 - INFO - Successfully saved data to data/fund_flows.json
+2026-12-07 06:00:26,767 - INFO - Successfully saved data to data/market_sentiment_history.json
+2026-12-07 06:00:26,768 - INFO - Successfully saved data to data/market_breadth.json
+2026-12-07 06:00:26,768 - INFO - Successfully generated dummy data.
+2026-12-07 06:00:26,768 - INFO - Data synchronization complete.
