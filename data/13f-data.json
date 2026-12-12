@@ -1,60 +1,60 @@
 {
-    "timestamp": "2026-12-11 13:32:07",
+    "timestamp": "2026-12-12 13:33:24",
     "fund_name": "伯克希爾·哈撒韋 (BRK.B) 13F 持倉 (Q3 2026)",
-    "total_value": 399.55,
-    "cash_ratio": 166.68,
-    "top_10_ratio": 80.27,
-    "quarterly_change": -4.68,
+    "total_value": 384.75,
+    "cash_ratio": 177.57,
+    "top_10_ratio": 82.78,
+    "quarterly_change": -3.07,
     "holdings": [
         {
             "symbol": "AAPL",
-            "value": 141.48,
-            "change": 1.45
+            "value": 152.75,
+            "change": -0.11
         },
         {
             "symbol": "BAC",
-            "value": 56.49,
-            "change": -1.37
+            "value": 59.19,
+            "change": 5.25
         },
         {
             "symbol": "KO",
-            "value": 27.59,
-            "change": -0.14
-        },
-        {
-            "symbol": "AMZN",
-            "value": 12.68,
-            "change": 3.69
-        },
-        {
-            "symbol": "AXP",
-            "value": 8.46,
-            "change": 1.56
-        },
-        {
-            "symbol": "CVX",
-            "value": 5.02,
-            "change": 4.98
-        },
-        {
-            "symbol": "OXY",
-            "value": 4.66,
-            "change": 3.47
-        },
-        {
-            "symbol": "MCO",
-            "value": 3.14,
+            "value": 25.04,
             "change": -0.89
         },
         {
+            "symbol": "AMZN",
+            "value": 15.39,
+            "change": -2.78
+        },
+        {
+            "symbol": "AXP",
+            "value": 10.72,
+            "change": -3.11
+        },
+        {
+            "symbol": "CVX",
+            "value": 8.25,
+            "change": -3.11
+        },
+        {
+            "symbol": "OXY",
+            "value": 4.88,
+            "change": -4.86
+        },
+        {
+            "symbol": "MCO",
+            "value": 2.46,
+            "change": -0.57
+        },
+        {
             "symbol": "VRSN",
-            "value": 2.82,
-            "change": -0.86
+            "value": 2.64,
+            "change": -0.98
         },
         {
             "symbol": "HPQ",
-            "value": 1.48,
-            "change": -0.73
+            "value": 1.26,
+            "change": 0.03
         }
     ]
 }
