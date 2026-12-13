@@ -1,60 +1,60 @@
 {
-    "timestamp": "2026-12-12 13:33:24",
+    "timestamp": "2026-12-13 11:31:00",
     "fund_name": "伯克希爾·哈撒韋 (BRK.B) 13F 持倉 (Q3 2026)",
-    "total_value": 384.75,
-    "cash_ratio": 177.57,
-    "top_10_ratio": 82.78,
-    "quarterly_change": -3.07,
+    "total_value": 402.82,
+    "cash_ratio": 150.77,
+    "top_10_ratio": 83.44,
+    "quarterly_change": 4.64,
     "holdings": [
         {
             "symbol": "AAPL",
-            "value": 152.75,
-            "change": -0.11
+            "value": 147.96,
+            "change": 0.61
         },
         {
             "symbol": "BAC",
-            "value": 59.19,
-            "change": 5.25
+            "value": 54.61,
+            "change": -4.06
         },
         {
             "symbol": "KO",
-            "value": 25.04,
-            "change": -0.89
+            "value": 25.98,
+            "change": 1.53
         },
         {
             "symbol": "AMZN",
-            "value": 15.39,
-            "change": -2.78
+            "value": 16.59,
+            "change": 0.47
         },
         {
             "symbol": "AXP",
-            "value": 10.72,
-            "change": -3.11
+            "value": 11.8,
+            "change": -1.54
         },
         {
             "symbol": "CVX",
-            "value": 8.25,
-            "change": -3.11
+            "value": 7.34,
+            "change": 2.77
         },
         {
             "symbol": "OXY",
-            "value": 4.88,
-            "change": -4.86
+            "value": 6.13,
+            "change": 4.82
         },
         {
             "symbol": "MCO",
-            "value": 2.46,
-            "change": -0.57
+            "value": 2.98,
+            "change": -1.18
         },
         {
             "symbol": "VRSN",
-            "value": 2.64,
-            "change": -0.98
+            "value": 2.2,
+            "change": -1.11
         },
         {
             "symbol": "HPQ",
-            "value": 1.26,
-            "change": 0.03
+            "value": 0.8,
+            "change": -0.23
         }
     ]
 }
