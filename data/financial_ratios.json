@@ -1,15 +1,15 @@
 [
     {
         "symbol": "SPY",
-        "timestamp": "2026-12-16 10:55:49",
-        "pe_ratio": 20.888323,
+        "timestamp": "2026-12-17 04:32:49",
+        "pe_ratio": 21.118269,
         "dividend_yield": 1.03,
         "source": "Yahoo Finance"
     },
     {
         "symbol": "QQQ",
-        "timestamp": "2026-12-16 10:55:49",
-        "pe_ratio": 23.531952,
+        "timestamp": "2026-12-17 04:32:49",
+        "pe_ratio": 23.99806,
         "dividend_yield": 0.47,
         "source": "Yahoo Finance"
     }
