@@ -1,60 +1,60 @@
 {
-    "timestamp": "2026-12-19 03:45:18",
+    "timestamp": "2026-12-20 03:31:29",
     "fund_name": "伯克希爾·哈撒韋 (BRK.B) 13F 持倉 (Q3 2026)",
-    "total_value": 404.39,
-    "cash_ratio": 165.71,
-    "top_10_ratio": 81.91,
-    "quarterly_change": -3.78,
+    "total_value": 431.05,
+    "cash_ratio": 179.49,
+    "top_10_ratio": 85.09,
+    "quarterly_change": -1.23,
     "holdings": [
         {
             "symbol": "AAPL",
-            "value": 156.24,
-            "change": 2.9
+            "value": 155.94,
+            "change": -1.32
         },
         {
             "symbol": "BAC",
-            "value": 53.78,
-            "change": 3.12
+            "value": 59.13,
+            "change": -2.92
         },
         {
             "symbol": "KO",
-            "value": 28.84,
-            "change": 1.53
+            "value": 28.5,
+            "change": 0.03
         },
         {
             "symbol": "AMZN",
-            "value": 17.08,
-            "change": -0.93
+            "value": 11.22,
+            "change": -1.99
         },
         {
             "symbol": "AXP",
-            "value": 9.67,
-            "change": -1.1
+            "value": 9.3,
+            "change": -0.19
         },
         {
             "symbol": "CVX",
-            "value": 6.99,
-            "change": -2.95
+            "value": 8.8,
+            "change": -1.19
         },
         {
             "symbol": "OXY",
-            "value": 6.1,
-            "change": 0.35
+            "value": 5.84,
+            "change": -2.98
         },
         {
             "symbol": "MCO",
-            "value": 3.14,
-            "change": 0.55
+            "value": 3.31,
+            "change": -1.28
         },
         {
             "symbol": "VRSN",
-            "value": 1.11,
-            "change": 0.81
+            "value": 2.26,
+            "change": 1.83
         },
         {
             "symbol": "HPQ",
-            "value": 1.56,
-            "change": -0.4
+            "value": 1.86,
+            "change": -0.99
         }
     ]
 }
