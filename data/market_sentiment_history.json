@@ -1,13 +1,13 @@
 {
-    "timestamp": "2026-12-21 03:51:06",
+    "timestamp": "2026-12-22 05:25:29",
     "history": [
         {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "sentiment": "Greed",
             "value": 65
         },
         {
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "sentiment": "Neutral",
             "value": 50
         }
