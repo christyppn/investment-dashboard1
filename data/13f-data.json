@@ -1,60 +1,60 @@
 {
-    "timestamp": "2026-12-23 04:41:01",
+    "timestamp": "2026-12-24 04:46:11",
     "fund_name": "伯克希爾·哈撒韋 (BRK.B) 13F 持倉 (Q3 2026)",
-    "total_value": 391.07,
-    "cash_ratio": 161.83,
-    "top_10_ratio": 85.89,
-    "quarterly_change": 0.33,
+    "total_value": 423.35,
+    "cash_ratio": 165.12,
+    "top_10_ratio": 82.67,
+    "quarterly_change": -2.92,
     "holdings": [
         {
             "symbol": "AAPL",
-            "value": 142.81,
-            "change": 2.03
+            "value": 141.77,
+            "change": -0.46
         },
         {
             "symbol": "BAC",
-            "value": 59.38,
-            "change": 5.48
+            "value": 59.64,
+            "change": 3.68
         },
         {
             "symbol": "KO",
-            "value": 26.58,
-            "change": 1.92
+            "value": 28.51,
+            "change": 1.76
         },
         {
             "symbol": "AMZN",
-            "value": 16.5,
-            "change": 4.94
+            "value": 19.4,
+            "change": -3.74
         },
         {
             "symbol": "AXP",
-            "value": 8.9,
-            "change": -2.08
+            "value": 11.22,
+            "change": 2.78
         },
         {
             "symbol": "CVX",
-            "value": 5.74,
-            "change": -4.12
+            "value": 6.92,
+            "change": -0.32
         },
         {
             "symbol": "OXY",
-            "value": 3.99,
-            "change": -5.2
+            "value": 5.15,
+            "change": 3.07
         },
         {
             "symbol": "MCO",
-            "value": 4.63,
-            "change": -1.57
+            "value": 4.71,
+            "change": -1.14
         },
         {
             "symbol": "VRSN",
-            "value": 1.03,
-            "change": 1.75
+            "value": 1.22,
+            "change": -1.2
         },
         {
             "symbol": "HPQ",
-            "value": 1.81,
-            "change": 0.08
+            "value": 1.53,
+            "change": 0.59
         }
     ]
 }
