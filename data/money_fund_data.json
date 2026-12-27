@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-26 04:28:58",
+    "timestamp": "2026-12-27 04:08:26",
     "funds": [
         {
             "symbol": "VOO",
@@ -11,6 +11,12 @@
             "symbol": "VTI",
             "latest_price": 364.7200012207031,
             "daily_change_percent": 0.720779866538801,
+            "date": "2026-12-24"
+        },
+        {
+            "symbol": "BND",
+            "latest_price": 70.76000213623047,
+            "daily_change_percent": 0.014137295025395957,
             "date": "2026-12-24"
         },
         {
