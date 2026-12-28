@@ -8283,3 +8283,26 @@
 2026-12-27 04:08:27,413 - INFO - Successfully saved data to data/market_breadth.json
 2026-12-27 04:08:27,413 - INFO - Successfully generated dummy data.
 2026-12-27 04:08:27,413 - INFO - Data synchronization complete.
+2026-12-28 04:37:34,363 - INFO - Starting data synchronization script...
+2026-12-28 04:37:34,506 - INFO - Successfully saved data to data/fear_greed_index.json
+2026-12-28 04:37:34,506 - INFO - Successfully fetched Fear & Greed Index from Alternative.me API.
+2026-12-28 04:37:35,423 - WARNING - HIBOR data is old. Date: 2026-11-30. Max freshness: 5 days.
+2026-12-28 04:37:35,424 - INFO - Successfully saved data to data/hibor_rates.json
+2026-12-28 04:37:35,424 - INFO - Successfully fetched HIBOR rates.
+2026-12-28 04:37:37,022 - ERROR - 
+1 Failed download:
+2026-12-28 04:37:37,022 - ERROR - ['VTI']: OperationalError('database is locked')
+2026-12-28 04:37:37,134 - INFO - Successfully saved data to data/market_data_history.json
+2026-12-28 04:37:37,135 - INFO - Successfully saved data to data/money_fund_data.json
+2026-12-28 04:37:37,135 - INFO - Successfully fetched market data from Yahoo Finance.
+2026-12-28 04:37:37,377 - INFO - Successfully fetched financial ratios for SPY.
+2026-12-28 04:37:37,538 - INFO - Successfully fetched financial ratios for QQQ.
+2026-12-28 04:37:37,587 - INFO - Successfully saved data to data/financial_ratios.json
+2026-12-28 04:37:37,851 - INFO - Successfully saved data to data/market_breadth.json
+2026-12-28 04:37:37,886 - INFO - Successfully saved data to data/13f-data.json
+2026-12-28 04:37:37,891 - INFO - Successfully saved data to data/market_sentiment.json
+2026-12-28 04:37:37,891 - INFO - Successfully saved data to data/fund_flows.json
+2026-12-28 04:37:37,892 - INFO - Successfully saved data to data/market_sentiment_history.json
+2026-12-28 04:37:37,896 - INFO - Successfully saved data to data/market_breadth.json
+2026-12-28 04:37:37,896 - INFO - Successfully generated dummy data.
+2026-12-28 04:37:37,896 - INFO - Data synchronization complete.
