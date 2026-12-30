@@ -8329,3 +8329,23 @@
 2026-12-29 05:49:19,663 - INFO - Successfully saved data to data/market_breadth.json
 2026-12-29 05:49:19,663 - INFO - Successfully generated dummy data.
 2026-12-29 05:49:19,663 - INFO - Data synchronization complete.
+2026-12-30 04:49:57,890 - INFO - Starting data synchronization script...
+2026-12-30 04:49:58,529 - INFO - Successfully saved data to data/fear_greed_index.json
+2026-12-30 04:49:58,529 - INFO - Successfully fetched Fear & Greed Index from Alternative.me API.
+2026-12-30 04:49:59,499 - WARNING - HIBOR data is old. Date: 2026-11-30. Max freshness: 5 days.
+2026-12-30 04:49:59,499 - INFO - Successfully saved data to data/hibor_rates.json
+2026-12-30 04:49:59,499 - INFO - Successfully fetched HIBOR rates.
+2026-12-30 04:50:00,689 - INFO - Successfully saved data to data/market_data_history.json
+2026-12-30 04:50:00,689 - INFO - Successfully saved data to data/money_fund_data.json
+2026-12-30 04:50:00,689 - INFO - Successfully fetched market data from Yahoo Finance.
+2026-12-30 04:50:00,848 - INFO - Successfully fetched financial ratios for SPY.
+2026-12-30 04:50:00,969 - INFO - Successfully fetched financial ratios for QQQ.
+2026-12-30 04:50:00,969 - INFO - Successfully saved data to data/financial_ratios.json
+2026-12-30 04:50:01,082 - INFO - Successfully saved data to data/market_breadth.json
+2026-12-30 04:50:01,083 - INFO - Successfully saved data to data/13f-data.json
+2026-12-30 04:50:01,083 - INFO - Successfully saved data to data/market_sentiment.json
+2026-12-30 04:50:01,083 - INFO - Successfully saved data to data/fund_flows.json
+2026-12-30 04:50:01,083 - INFO - Successfully saved data to data/market_sentiment_history.json
+2026-12-30 04:50:01,083 - INFO - Successfully saved data to data/market_breadth.json
+2026-12-30 04:50:01,083 - INFO - Successfully generated dummy data.
+2026-12-30 04:50:01,083 - INFO - Data synchronization complete.
