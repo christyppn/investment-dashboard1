@@ -1,60 +1,60 @@
 {
-    "timestamp": "2026-12-31 04:54:34",
+    "timestamp": "2027-01-01 05:14:37",
     "fund_name": "伯克希爾·哈撒韋 (BRK.B) 13F 持倉 (Q3 2026)",
-    "total_value": 393.98,
-    "cash_ratio": 171.46,
-    "top_10_ratio": 85.94,
-    "quarterly_change": -0.38,
+    "total_value": 441.67,
+    "cash_ratio": 165.16,
+    "top_10_ratio": 83.32,
+    "quarterly_change": -2.36,
     "holdings": [
         {
             "symbol": "AAPL",
-            "value": 148.43,
-            "change": 1.36
+            "value": 156.89,
+            "change": -2.78
         },
         {
             "symbol": "BAC",
-            "value": 51.52,
-            "change": 1.77
+            "value": 52.49,
+            "change": 4.83
         },
         {
             "symbol": "KO",
-            "value": 25.37,
-            "change": 1.31
+            "value": 28.34,
+            "change": 0.52
         },
         {
             "symbol": "AMZN",
-            "value": 13.85,
-            "change": -1.02
+            "value": 14.98,
+            "change": -3.86
         },
         {
             "symbol": "AXP",
-            "value": 10.31,
-            "change": -0.73
+            "value": 11.03,
+            "change": 1.65
         },
         {
             "symbol": "CVX",
-            "value": 8.35,
-            "change": 0.23
+            "value": 8.62,
+            "change": 3.3
         },
         {
             "symbol": "OXY",
-            "value": 3.7,
-            "change": -1.27
+            "value": 5.8,
+            "change": 7.49
         },
         {
             "symbol": "MCO",
-            "value": 3.69,
-            "change": 2.92
+            "value": 3.56,
+            "change": -0.83
         },
         {
             "symbol": "VRSN",
-            "value": 2.03,
-            "change": 0.89
+            "value": 1.35,
+            "change": -0.85
         },
         {
             "symbol": "HPQ",
-            "value": 1.02,
-            "change": 0.78
+            "value": 1.0,
+            "change": -0.8
         }
     ]
 }
