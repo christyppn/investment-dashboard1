@@ -1,60 +1,60 @@
 {
-    "timestamp": "2027-01-01 05:14:37",
+    "timestamp": "2027-01-02 04:44:35",
     "fund_name": "伯克希爾·哈撒韋 (BRK.B) 13F 持倉 (Q3 2026)",
-    "total_value": 441.67,
-    "cash_ratio": 165.16,
-    "top_10_ratio": 83.32,
-    "quarterly_change": -2.36,
+    "total_value": 407.12,
+    "cash_ratio": 179.79,
+    "top_10_ratio": 81.57,
+    "quarterly_change": 2.04,
     "holdings": [
         {
             "symbol": "AAPL",
-            "value": 156.89,
-            "change": -2.78
+            "value": 154.45,
+            "change": 0.2
         },
         {
             "symbol": "BAC",
-            "value": 52.49,
-            "change": 4.83
+            "value": 53.48,
+            "change": 0.56
         },
         {
             "symbol": "KO",
-            "value": 28.34,
-            "change": 0.52
+            "value": 27.0,
+            "change": -1.05
         },
         {
             "symbol": "AMZN",
-            "value": 14.98,
-            "change": -3.86
+            "value": 11.28,
+            "change": -0.92
         },
         {
             "symbol": "AXP",
-            "value": 11.03,
-            "change": 1.65
+            "value": 11.89,
+            "change": -2.71
         },
         {
             "symbol": "CVX",
-            "value": 8.62,
-            "change": 3.3
+            "value": 6.24,
+            "change": 4.81
         },
         {
             "symbol": "OXY",
-            "value": 5.8,
-            "change": 7.49
+            "value": 3.05,
+            "change": 7.27
         },
         {
             "symbol": "MCO",
-            "value": 3.56,
-            "change": -0.83
+            "value": 4.37,
+            "change": 2.08
         },
         {
             "symbol": "VRSN",
-            "value": 1.35,
-            "change": -0.85
+            "value": 2.19,
+            "change": 0.16
         },
         {
             "symbol": "HPQ",
-            "value": 1.0,
-            "change": -0.8
+            "value": 1.54,
+            "change": 0.1
         }
     ]
 }
